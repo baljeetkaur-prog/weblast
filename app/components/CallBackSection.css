@@ -1,0 +1,232 @@
+/* ================= SECTION ================= */
+.callback-section {
+  position: relative;
+
+  /* Background image */
+  background-image: url("/images/world_dots.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  -webkit-background-size: cover; /* Safari fix */
+
+  /* Fallback / subtle color */
+  background-color: #000; 
+
+  padding: 100px 20px;
+  color: #fff;
+  overflow: hidden; /* ensures overlay doesn’t spill out */
+}
+.callback-overlay {
+  position: absolute;
+  inset: 0; /* top/right/bottom/left = 0 */
+  background-color: #000; 
+  pointer-events: none; /* doesn’t block clicks */
+  z-index: 1;
+}
+.callback-container {
+  position: relative;
+  z-index: 2; /* above overlay */
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT */
+.callback-small {
+  color: #0088fe; 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.callback-big {
+  font-size: 48px;
+  margin: 10px 0;
+  font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+}
+
+.callback-text {
+  color: #ccc;
+  line-height: 1.6;
+  max-width: 500px;
+  font-size: 16px; 
+}
+
+/* RIGHT FORM */
+.callback-right {
+  background: #0088fe; 
+  padding: 30px;
+  border-radius: 4px;
+  backdrop-filter: blur(6px);
+}
+
+/* Form Head */
+.callback-form-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #aaa;
+}
+
+/* Form Grid */
+.callback-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.callback-form input,
+.callback-form select {
+  padding: 12px 14px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+  font-size: 15px;
+
+  background: #fff;     /* ✅ white background */
+  color: #000;          /* ✅ black text */
+}
+
+.callback-form select {
+  padding: 12px 40px 12px 14px; /* 🔥 extra right space */
+  appearance: none; /* remove default ugly arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: #fff url("data:image/svg+xml;utf8,<svg fill='black' height='20' viewBox='0 0 20 20' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M5 7l5 5 5-5z'/></svg>") no-repeat right 12px center;
+}
+.callback-form select option {
+  color: #000;
+  background: #fff;
+}
+.callback-btn {
+  background: #0f3f91; 
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  display: flex;              /* 🔥 align icon + text */
+  align-items: center;
+  justify-content: center;
+  gap: 8px;                  /* space between icon & text */
+  padding: 12px;
+}
+
+.callback-btn:hover {
+  background: #000;
+}
+
+/* Icon size tweak */
+.callback-btn svg {
+  font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .callback-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .callback-section {
+    padding: 70px 20px;
+  }
+
+  .callback-big {
+    font-size: 28px;
+  }
+
+  .callback-form {
+    grid-template-columns: 1fr;
+  }
+
+  .callback-form-head {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+@media (max-width: 992px) {
+  .callback-container {
+    grid-template-columns: 1fr; /* stack */
+    gap: 40px;
+  }
+
+  .callback-left {
+    text-align: center; /* better balance */
+  }
+
+  .callback-text {
+    margin: 0 auto;
+  }
+
+  .callback-right {
+    padding: 25px;
+  }
+}
+@media (max-width: 768px) {
+  .callback-section {
+    padding: 60px 20px;
+  }
+
+  .callback-big {
+    font-size: 26px;
+  }
+
+  .callback-small {
+    font-size: 12px;
+  }
+
+  .callback-text {
+    font-size: 14px;
+  }
+
+  .callback-form {
+    grid-template-columns: 1fr; /* single column */
+    gap: 12px;
+  }
+
+  .callback-right {
+    padding: 20px;
+  }
+
+  .callback-btn {
+    width: 100%; /* full width button */
+  }
+}
+@media (max-width: 480px) {
+  .callback-section {
+    padding: 50px 15px;
+  }
+
+  .callback-big {
+    font-size: 22px;
+  }
+
+  .callback-text {
+    font-size: 13px;
+  }
+
+  .callback-form input,
+  .callback-form select {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .callback-btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

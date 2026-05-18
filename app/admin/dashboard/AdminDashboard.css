@@ -1,0 +1,332 @@
+/* Layout */
+.admindash-dashboard {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+
+.admindash-sidebar {
+  width: 230px;
+  min-width: 230px;
+  height: 100vh;
+
+  background: #ffffff;           /* ✅ white sidebar */
+  color: #333;
+
+  padding: 20px;
+  flex-shrink: 0;
+
+  border-right: 1px solid #e0e0e0;  /* ✅ grey right border */
+}
+.admindash-logo {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.admindash-logo h2 {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.admindash-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admindash-nav a {
+  color: #444;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.admindash-nav a svg {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.admindash-nav a:hover {
+  background: #f5f7fa;
+  color: #023069;
+}
+
+.admindash-active {
+  background: #eaf3ff;
+  color: #023069;
+  font-weight: 600;
+}
+/* MAIN */
+.admindash-main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TOP BAR */
+.admindash-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.admindash-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  width: 250px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.admindash-search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.admindash-search-icon {
+  color: #888;
+}
+/* RIGHT */
+.admindash-topbar-right {
+  position: relative;
+}
+
+.admindash-avatar {
+  cursor: pointer;
+  color: #023069;
+}
+
+/* DROPDOWN */
+.admindash-dropdown {
+  position: absolute;
+  right: 0;
+  top: 35px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  font-size: 14px; 
+}
+
+.admindash-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.admindash-dropdown button svg {
+  font-size: 14px;
+  color: #555;
+}
+
+.admindash-dropdown button:hover {
+  background: #f5f5f5;
+}
+
+/* HEADER */
+.admindash-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.admindash-dashboard-header h1 {
+  font-size: 22px;
+  font-weight: 600; 
+  margin: 0;
+}
+
+.admindash-dashboard-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+.admindash-datetime {
+  font-size: 14px;
+  color: #000;
+}
+
+/* CARDS */
+.admindash-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 0 20px;
+}
+
+/* CARD */
+.admindash-card {
+  padding: 20px;
+  border-radius: 4px;
+  color: white;
+}
+
+.admindash-card h3 {
+  font-size: 14px;
+}
+
+.admindash-card p {
+  font-size: 30px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.admindash-blue {
+  background: linear-gradient(135deg, #023069, #1fb9c9);
+}
+
+.admindash-green {
+ background: linear-gradient(135deg, #023069, #1fb9c9);
+}
+
+.admindash-orange {
+  background: linear-gradient(135deg, #023069, #1fb9c9);
+}
+.admindash-welcome-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admindash-welcome-icon {
+  color: #023069;
+  font-size: 20px;
+}
+.admindash-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* text block stays left */
+.admindash-card > div {
+  display: flex;
+  flex-direction: column;
+}
+.admindash-card-ice-icon {
+  font-size: 70px;
+  opacity: 0.12;
+  color: white;
+
+  position: absolute;
+  right: 15px;
+
+  top: 50%;              /* ✅ center vertically */
+  transform: translateY(-50%);  /* ✅ perfect centering */
+
+  pointer-events: none;
+}
+.admindash-card {
+  cursor: pointer;
+}
+.admindash-password-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ADD THIS BOX WRAPPER STYLE (important) */
+.admindash-password-form {
+  width: 100%;
+  max-width: 420px;   /* ✅ controls form width */
+  background: white;
+  padding: 25px;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* label spacing fix */
+.admindash-password-form label {
+  font-size: 13px;
+  margin-bottom: 2px;
+  color: #333;
+  display: block;
+}
+
+/* input styling */
+.admindash-password-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* button */
+.admindash-password-form button {
+  margin-top: 10px;
+  padding: 10px;
+  background: linear-gradient(135deg, #023069, #1fb9c9);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.admindash-password-form button:hover {
+  opacity: 0.9;
+}
+.admindash-password-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admindash-password-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.admindash-password-input input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 40px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  outline: none;
+}
+
+.admindash-password-input span {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+}

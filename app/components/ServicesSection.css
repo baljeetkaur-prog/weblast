@@ -1,0 +1,155 @@
+/* Section */
+.servicesec-section {
+  background: #f7f7f7;
+  padding: 100px 0;
+}
+
+/* Header */
+.servicesec-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.servicesec-subtitle {
+ color: #0088fe; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.servicesec-header h2 {
+      color: #000;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.3;
+    font-family: 'Oswald', sans-serif;
+}
+
+.servicesec-header p {
+  color: #555;
+    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Grid */
+.servicesec-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.servicesec-card {
+  position: relative;
+  height: 220px;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Image */
+.servicesec-img {
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.servicesec-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.6),
+    rgba(0, 0, 0, 0.4),
+    rgba(0, 0, 0, 0.7)
+  );
+  z-index: 1;
+}
+.servicesec-card h3 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+  width: 80%;
+  max-width: 300px;
+
+  color: #fff;
+  font-size: 24px;
+  text-align: center;
+  z-index: 2;
+
+  line-height: 1.3;
+
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.9);
+
+  /* 🔥 NEW */
+  background: rgba(0, 0, 0, 0.35);
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+/* Hover effect */
+.servicesec-card:hover .servicesec-img {
+  transform: scale(1.08);
+}
+
+/* Button */
+.servicesec-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.servicesec-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f3f91; 
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.servicesec-btn:hover {
+  background: #0a4a9c;
+}
+
+/* Icon */
+.servicesec-btn-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.servicesec-btn:hover .servicesec-btn-icon {
+  transform: translateX(4px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .servicesec-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .servicesec-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .servicesec-card {
+    height: 200px;
+  }
+
+  .servicesec-header h2 {
+    font-size: 26px;
+  }
+}

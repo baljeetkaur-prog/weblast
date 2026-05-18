@@ -1,0 +1,383 @@
+.aboutsec-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+/* Layout */
+.aboutsec-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* LEFT IMAGE */
+.aboutsec-image {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+.aboutsec-main-img {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Badge */
+.aboutsec-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+/* RIGHT CONTENT */
+.aboutsec-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtitle */
+.aboutsec-subtitle {
+  font-size: 15px;
+  color: #0088fe;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom:5px; 
+}
+
+/* Heading */
+.aboutsec-content h2 {
+  font-size: 40px;
+  color: #000;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top:0; 
+  margin-bottom: 20px; 
+}
+
+/* Paragraphs */
+.aboutsec-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px; 
+}
+
+/* Buttons wrapper */
+.aboutsec-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+/* Primary button */
+.aboutsec-primary-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f3f91; 
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.aboutsec-primary-btn:hover {
+  background: #0a4a9c;
+}
+
+/* Icon animation */
+.aboutsec-btn-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.aboutsec-primary-btn:hover .aboutsec-btn-icon {
+  transform: translateX(4px);
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+  .aboutsec-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutsec-image {
+    height: 350px;
+  }
+
+  .aboutsec-badge {
+    bottom: -10px;
+    right: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .aboutsec-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .aboutsec-image {
+    height: 300px;
+  }
+
+  /* 🔥 Keep overlay style but balanced */
+  .aboutsec-badge {
+    bottom: -10px;   /* still outside, but less */
+    right: -10px;
+    padding: 6px;
+  }
+
+  .aboutsec-badge img {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  /* Optional: better spacing below image */
+  .aboutsec-image {
+    margin-bottom: 20px;
+  }
+
+  /* Text center (optional but cleaner) */
+  .aboutsec-content {
+    text-align: center;
+    align-items: center;
+  }
+
+  .aboutsec-buttons {
+    justify-content: center;
+  }
+}
+@media (max-width: 768px) {
+  .aboutsec-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .aboutsec-image {
+    height: 300px;
+  }
+  /* Text alignment improvement */
+  .aboutsec-content {
+    text-align: center;
+    align-items: center;
+  }
+
+  .aboutsec-content h2 {
+    font-size: 26px;
+  }
+
+  .aboutsec-content p {
+    font-size: 14px;
+  }
+
+  .aboutsec-buttons {
+    justify-content: center;
+  }
+}
+/* Section */
+.whychoose-section {
+  background: #f8f8f8;
+  padding: 100px 0;
+}
+
+/* Container */
+.whychoose-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: 0 auto;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 0 20px; /* horizontal padding for small screens */
+}
+
+/* LEFT TEXT */
+.whychoose-left {
+  flex: 1 1 500px;
+  padding-right: 20px;
+}
+
+.whychoose-small {
+  color: #0088fe; 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.whychoose-big {
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.aboutsec-content h2,
+.whychoose-big {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.whychoose-left p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.whychoose-cta {
+  color: #fff;
+  cursor: pointer;
+  background: #0f3f91; 
+  border: none;
+  border-radius: 4px;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  font-size: 15px;
+  transition: all 0.3s;
+  display: flex;
+}
+
+.whychoose-cta:hover {
+  background: #0a4a9c;
+}
+
+.whychoose-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.whychoose-cta:hover .whychoose-icon {
+  transform: translateX(4px);
+}
+
+/* RIGHT SLIDER */
+.whychoose-right {
+  flex: 1 1 500px;
+  max-width: 500px;
+  width: 100%;
+  position: relative;
+  padding-left: 20px;
+}
+
+.compare-container {
+  position: relative;
+  width: 100%;
+  height: 400px; /* default height */
+}
+
+.compare-container .react-compare-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.compare-container .react-compare-slider-handle {
+  touch-action: none;
+}
+
+/* Badges inside slider */
+.badge {
+  position: absolute;
+  top: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.badge.before { left: 15px; }
+.badge.after { right: 15px; }
+
+/* ==================== RESPONSIVE ==================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .whychoose-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 40px;
+    padding: 0 40px;
+  }
+
+  .whychoose-left, .whychoose-right {
+    padding: 0;
+  }
+
+  .compare-container {
+    height: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .whychoose-left h2 {
+    font-size: 26px;
+  }
+
+  .whychoose-left p {
+    font-size: 14px;
+  }
+
+  .whychoose-cta {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .compare-container {
+    height: 250px;
+  }
+
+  .badge {
+    font-size: 13px;
+    padding: 5px 12px;
+    top: 12px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .whychoose-left h2 {
+    font-size: 22px;
+  }
+
+  .whychoose-left p {
+    font-size: 13px;
+  }
+
+  .whychoose-cta {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  .compare-container {
+    height: 200px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 4px 10px;
+    top: 10px;
+  }
+}

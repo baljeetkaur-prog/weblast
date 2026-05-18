@@ -1,0 +1,637 @@
+/* ===== Banner ===== */
+.waterdamage-banner {
+  position: relative;
+  height: 300px;
+  background: url("/images/bg_img2.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.waterdamage-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.waterdamage-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.waterdamage-title {
+  font-size: 55px;
+  font-weight: 700;
+  font-family: 'Oswald', sans-serif;
+}
+
+.waterdamage-breadcrumb a {
+  color:#0088fe;
+  text-decoration: none;
+}
+
+.waterdamage-breadcrumb span {
+  color: #fff;
+}
+
+/* ===== Section ===== */
+.waterdamage-section {
+  background: #fff;
+  padding: 80px 0;
+}
+
+.waterdamage-inner {
+  max-width: 1300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+/* ===== LEFT ===== */
+.waterdamage-left {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Services Box (Blue) */
+.waterdamage-box:first-child {
+  background: #0f3f91; 
+  padding: 20px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+/* Heading */
+.waterdamage-box:first-child h3 {
+  color: #fff;
+  font-size: 25px;
+}
+
+/* List items */
+.waterdamage-box:first-child ul li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 15px;
+  transition: all 0.5s ease-in-out;
+}
+
+/* Hover effect */
+.waterdamage-box:first-child ul li:hover {
+  transform: translateX(6px);
+  cursor: pointer;
+}
+
+/* Common box styles */
+.waterdamage-box h3 {
+  margin-bottom: 15px;
+  font-family: 'Oswald', sans-serif;
+}
+
+.waterdamage-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.waterdamage-box ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+.waterdamage-box ul li a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  width: 100%;
+}
+
+
+.waterdamage-box ul li:last-child {
+  border-bottom: none;
+}
+
+/* Icon */
+.waterdamage-list-icon {
+  font-size: 12px;
+  margin-right: 8px;
+  color: #0088fe;
+}
+
+/* ===== CONTACT BOX ===== */
+.contact-box {
+  box-shadow: 0 0px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+/* Image full width */
+.contact-box img {
+  width: 100%;
+  display: block;
+}
+
+/* Text spacing */
+.contact-box h4,
+.contact-box p,
+.contact-box button {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Heading */
+.contact-box h4 {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 20px;
+  color: #000; 
+}
+
+/* Paragraph */
+.contact-box p {
+  margin-bottom: 15px;
+  color: #777;
+  font-size: 15px;
+}
+
+/* Button */
+.waterdamage-contact-btn {
+  background:#0088fe;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 10px 10px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.waterdamage-contact-btn:hover {
+  background: #0f3f91; 
+}
+
+/* Icon */
+.waterdamage-btn-icon {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.waterdamage-list-icon {
+  font-size: 12px;
+  margin-right: 8px;
+  color: #0088fe;
+}
+
+/* RIGHT */
+.waterdamage-right h2 {
+  font-size: 40px;
+  font-family: 'Oswald', sans-serif;
+  color: #000; 
+}
+
+.waterdamage-right p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Images */
+.waterdamage-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.waterdamage-images img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+/* Divider */
+.waterdamage-divider {
+  border-bottom: 1px solid #ddd;
+  margin: 30px 0;
+}
+
+/* ===== Callback Section ===== */
+.waterdamage-callback {
+  margin-top: 5px;
+}
+
+/* Title */
+.waterdamage-callback-title {
+  font-family: 'Oswald', sans-serif;
+  margin-bottom: 15px;
+  margin-top: 0;
+  font-size: 35px;
+  color: #000;
+}
+
+/* Black Box */
+.waterdamage-callback-box {
+  background: #000;
+  padding: 25px;
+  border-radius: 4px;
+}
+
+/* Form */
+.waterdamage-callback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Rows */
+.waterdamage-callback-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Inputs & Select */
+.waterdamage-callback-form input,
+.waterdamage-callback-form select {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fff;
+  color: #000;
+}
+
+/* Placeholder */
+.waterdamage-callback-form input::placeholder {
+  color: #777;
+}
+
+/* Remove outline */
+.waterdamage-callback-form input:focus,
+.waterdamage-callback-form select:focus {
+  outline: none;
+}
+
+/* Button */
+.waterdamage-callback-btn {
+  background:#0088fe;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.waterdamage-callback-btn:hover {
+  background: #0f3f91;
+}
+
+/* Icon */
+.waterdamage-callback-icon {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .waterdamage-callback-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Feature Layout ===== */
+.waterdamage-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 50px;
+}
+
+/* LEFT */
+.waterdamage-feature-left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.waterdamage-feature-title {
+  font-size: 35px;
+  color: #000;
+  font-family: 'Oswald', sans-serif;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* Paragraph */
+.waterdamage-feature-para {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* List */
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #666;
+}
+
+/* Icon Circle */
+.waterdamage-feature-icon {
+  width: 22px;
+  height: 22px;
+  background: #0088fe;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+/* RIGHT */
+.waterdamage-feature-right {
+  position: relative;
+}
+
+.compare-container {
+  position: relative;
+  width: 100%;
+  height: 500px; /* IMPORTANT */
+}
+.compare-container .react-compare-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.badge {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.badge.before {
+  left: 15px;
+}
+
+.badge.after {
+  right: 15px;
+}
+/* Responsive */
+@media (max-width: 992px) {
+  .waterdamage-feature {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .waterdamage-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .waterdamage-feature {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== Related Services ===== */
+.waterdamage-related {
+  margin-top: 20px;
+}
+
+.waterdamage-related-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.waterdamage-related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.waterdamage-related-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.waterdamage-related-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: 0.7s ease-in-out;
+}
+
+/* Overlay */
+.waterdamage-related-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.2),
+    transparent
+  );
+
+  color: #fff;
+}
+
+/* Text */
+.waterdamage-related-overlay h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.waterdamage-related-overlay span {
+  font-size: 16px;
+  color:#0088fe;
+  font-weight: 600;
+}
+
+/* Hover */
+.waterdamage-related-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .waterdamage-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .waterdamage-related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== Mobile (768px and below) ===== */
+@media (max-width: 768px) {
+
+  /* Banner */
+  .waterdamage-title {
+    font-size: 26px;
+  }
+
+  .waterdamage-breadcrumb {
+    font-size: 13px;
+  }
+
+  /* Main Heading */
+  .waterdamage-right h2 {
+    font-size: 26px;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  /* Paragraphs */
+  .waterdamage-right p,
+  .waterdamage-feature-para {
+    font-size: 14px;
+  }
+
+  /* Sidebar */
+  .waterdamage-box h3 {
+    font-size: 20px;
+  }
+
+  .waterdamage-box ul li {
+    font-size: 14px;
+  }
+
+  /* Contact Box */
+  .contact-box h4 {
+    font-size: 16px;
+  }
+
+  .contact-box p {
+    font-size: 13px;
+  }
+
+  .waterdamage-contact-btn {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  /* Callback */
+  .waterdamage-callback-title {
+    font-size: 24px;
+  }
+
+  .waterdamage-callback-form input,
+  .waterdamage-callback-form select {
+    font-size: 14px;
+  }
+
+  .waterdamage-callback-btn {
+    font-size: 14px;
+  }
+
+  /* Feature Section */
+  .waterdamage-feature-title {
+    font-size: 24px;
+  }
+
+  .feature-list li {
+    font-size: 14px;
+  }
+
+  /* Related Services */
+  .waterdamage-related-title {
+    font-size: 24px;
+  }
+
+  .waterdamage-related-overlay h4 {
+    font-size: 16px;
+  }
+
+  .waterdamage-related-overlay span {
+    font-size: 13px;
+  }
+
+  /* Fix spacing like IndusClean */
+  .waterdamage-section {
+    padding-top: 40px;
+  }
+
+  .waterdamage-inner {
+    margin-top: 0;
+  }
+
+  .waterdamage-right {
+    margin-top: 0;
+  }
+}
+/* ===== Mobile Layout Fix (like IndusClean) ===== */
+@media (max-width: 992px) {
+  .waterdamage-inner {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .waterdamage-right {
+    order: 1;
+  }
+
+  .waterdamage-left {
+    order: 2;
+  }
+}
+@media (max-width: 768px) {
+  .waterdamage-images {
+    grid-template-columns: 1fr;
+  }
+}

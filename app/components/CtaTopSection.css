@@ -1,0 +1,95 @@
+.cta-top {
+  position: relative;
+
+  /* Unified background shorthand for cross-device consistency */
+  background: #e6f3ff url("/images/steps-bg.png") center/cover no-repeat;
+
+  padding: 60px 20px; /* optional: mobile-friendly padding */
+}
+
+/* Overlay with light greenish tint */
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(31, 185, 201, 0.05); /* light green overlay */
+  pointer-events: none;
+  z-index: 1; /* sits above bg image, behind content */
+}
+
+/* Content */
+.cta-inner {
+  position: relative;
+  z-index: 2; /* above overlay */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.cta-card {
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Icon Box */
+.cta-icon-box {
+  width: 70px;
+  height: 70px;
+  background: #0f3f91; 
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 24px;
+}
+
+.cta-card h3 {
+  font-family: 'Oswald', sans-serif; /* 🔥 heading font */
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #000;
+  letter-spacing: 0.5px; /* optional premium feel */
+}
+.cta-card p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+  flex-grow: 1; /* pushes button down */
+}
+
+.cta-card a {
+  color: #0088fe; 
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: auto; /* pushes button to bottom */
+  font-size: 16px; 
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .cta-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cta-inner {
+    grid-template-columns: 1fr;
+  }
+}
+.cta-card {
+  text-decoration: none; /* remove link underline */
+  cursor: pointer;
+}
+/* make button look same */
+.cta-btn-link {
+  color: #0088fe; 
+  font-weight: 600;
+  margin-top: auto;
+  font-size: 16px;
+}

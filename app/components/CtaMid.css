@@ -1,0 +1,190 @@
+/* ==================== SECTION ==================== */
+.ctamid-section {
+  position: relative;
+  background: url("/images/bg_img2.jpeg") center/cover no-repeat;
+  padding: 170px 20px;
+}
+
+
+.ctamid-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.65)
+  ); /* darker gradient for focus */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Content container */
+.ctamid-container {
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.ctamid-small {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #0088fe;
+  font-weight: 700;
+}
+.ctamid-big {
+  font-size: 40px;
+  margin-top: 15px; 
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 30px;
+  text-shadow: 0 0px 0px rgba(0,0,0,0.6);
+
+  max-width: 900px;   /* 🔥 controls width */
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Button */
+.ctamid-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #0088fe;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ctamid-btn:hover {
+  background: #0f3f91; 
+}
+
+/* Icon animation */
+.ctamid-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.ctamid-btn:hover .ctamid-icon {
+  transform: translateX(4px);
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .ctamid-section {
+    padding: 100px 20px;
+  }
+
+  .ctamid-big {
+    font-size: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .ctamid-section {
+    padding: 80px 20px;
+  }
+
+  .ctamid-big {
+    font-size: 26px;
+  }
+
+  .ctamid-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .ctamid-section {
+    padding: 70px 15px;
+  }
+
+  .ctamid-big {
+    font-size: 22px;
+  }
+
+  .ctamid-btn {
+    font-size: 13px;
+    padding: 8px 18px;
+  }
+}
+/* ==================== LARGE TABLET ==================== */
+@media (max-width: 1024px) {
+  .ctamid-section {
+    padding: 120px 20px;
+  }
+
+  .ctamid-big {
+    font-size: 34px;
+    max-width: 700px;
+  }
+}
+
+/* ==================== TABLET ==================== */
+@media (max-width: 768px) {
+  .ctamid-section {
+    padding: 140px 20px;
+  }
+
+  .ctamid-small {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+  }
+
+  .ctamid-big {
+    font-size: 28px;
+    max-width: 600px; /* tighter width */
+  }
+
+  .ctamid-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+/* ==================== MOBILE ==================== */
+@media (max-width: 480px) {
+  .ctamid-section {
+    padding:140px 15px;
+  }
+
+  .ctamid-small {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .ctamid-big {
+    font-size: 22px;
+    max-width: 90%; /* full control on small screens */
+    line-height: 1.4;
+  }
+
+  .ctamid-btn {
+    font-size: 13px;
+    padding: 9px 18px;
+  }
+}
+
+/* ==================== EXTRA SMALL DEVICES ==================== */
+@media (max-width: 360px) {
+  .ctamid-big {
+    font-size: 20px;
+    max-width: 95%;
+  }
+
+  .ctamid-btn {
+    font-size: 12px;
+    padding: 8px 16px;
+  }
+}

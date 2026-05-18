@@ -1,0 +1,353 @@
+/* ===== Banner Section ===== */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.servicepage-banner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+
+  background-image: url("/images/bg_img2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Overlay ===== */
+.servicepage-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Content Container ===== */
+.servicepage-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1300px;
+  padding: 0 20px;
+  text-align: center;
+  color: #fff;
+}
+
+/* ===== Title ===== */
+.servicepage-title {
+  font-size: 55px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  font-family: 'Oswald', sans-serif;
+}
+
+/* ===== Breadcrumb ===== */
+.servicepage-breadcrumb {
+  font-size: 15px;
+}
+
+.servicepage-breadcrumb a {
+  color: #0088fe;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.servicepage-breadcrumb span {
+  color: #fff;
+}
+
+.servicepage-breadcrumb a:hover {
+  text-decoration: underline;
+}
+/* ===== Services Section ===== */
+.servicepage-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.servicepage-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.servicepage-card {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  transition: 0.7s ease;
+
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* ✅ add this */
+}
+
+.servicepage-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+/* Image */
+.servicepage-card-img {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+.servicepage-img {
+  object-fit: cover;
+}
+
+.servicepage-card-content {
+  padding: 20px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  flex: 1;
+}
+
+.servicepage-card-content h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+  color: #000; 
+  font-family: 'Oswald', sans-serif;
+}
+
+.servicepage-card-content p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.servicepage-btn {
+  margin-top: auto; /* 🔥 magic line */
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  background:#0f3f91; 
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Arrow */
+.servicepage-btn-icon {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover */
+.servicepage-btn:hover {
+  background: #0088fe;
+}
+.cta-highlight {
+  color: #0f3f91; 
+  font-weight: 700; /* makes it stand out nicely */
+}
+
+/* 🔥 Arrow move effect */
+.servicepage-btn:hover .servicepage-btn-icon {
+  transform: translateX(4px);
+}
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .servicepage-inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .servicepage-inner {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===================== TABLET (992px and below) ===================== */
+@media (max-width: 992px) {
+
+  /* Banner */
+  .servicepage-title {
+    font-size: 38px;
+  }
+
+  .servicepage-banner {
+    height: 260px;
+  }
+
+  /* Section spacing */
+  .servicepage-section {
+    padding: 80px 0;
+  }
+
+  /* Grid */
+  .servicepage-inner {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* Card */
+  .servicepage-card-img {
+    height: 200px;
+  }
+
+  .servicepage-card-content h3 {
+    font-size: 20px;
+  }
+
+  .servicepage-card-content p {
+    font-size: 14px;
+  }
+}
+/* ===================== MOBILE (768px and below) ===================== */
+@media (max-width: 768px) {
+
+  /* Banner */
+  .servicepage-banner {
+    height: 220px;
+  }
+
+  .servicepage-title {
+    font-size: 28px;
+  }
+
+  .servicepage-breadcrumb {
+    font-size: 13px;
+  }
+
+  /* Section */
+  .servicepage-section {
+    padding: 70px 0;
+  }
+
+  /* Grid */
+  .servicepage-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Card */
+  .servicepage-card-img {
+    height: 180px;
+  }
+
+  .servicepage-card-content {
+    padding: 18px;
+  }
+
+  .servicepage-card-content h3 {
+    font-size: 18px;
+  }
+
+  .servicepage-card-content p {
+    font-size: 13px;
+  }
+
+  /* Button */
+  .servicepage-btn {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+}
+/* ===================== SMALL MOBILE (480px and below) ===================== */
+@media (max-width: 480px) {
+
+  /* Banner */
+  .servicepage-title {
+    font-size: 24px;
+  }
+
+  /* Card text */
+  .servicepage-card-content h3 {
+    font-size: 16px;
+  }
+
+  .servicepage-card-content p {
+    font-size: 12px;
+  }
+
+  /* Button */
+  .servicepage-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+/* ===== CTA Section ===== */
+.servicepage-cta {
+  width: 100%;
+  background:#0088fe;
+  padding: 40px 20px;
+}
+
+/* Inner Container */
+.servicepage-cta-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Heading */
+.servicepage-cta-heading {
+  font-size: 30px;
+  font-family: 'Oswald', sans-serif;
+  color: #fff;
+  font-weight: 600;
+  max-width: 1000px; 
+  margin: 0;
+}
+
+/* Button */
+.servicepage-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  background: #0f3f91; 
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.servicepage-cta-btn:hover {
+  background: #000; 
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+  .servicepage-cta-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .servicepage-cta-heading {
+    font-size: 24px;
+  }
+
+  .servicepage-cta-btn {
+    margin-top: 10px;
+  }
+}

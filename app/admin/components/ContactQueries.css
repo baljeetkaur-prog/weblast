@@ -1,0 +1,128 @@
+.admindash-table-wrapper {
+  padding: 20px;
+}
+
+.admindash-table-wrapper h2 {
+  margin-bottom: 15px;
+  color: #023069;
+}
+
+.admindash-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.admindash-table th {
+  background: #023069;
+  color: white;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.admindash-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.admindash-table tr:hover {
+  background: #f5f7fa;
+}
+.admindash-form-group {
+  margin-bottom: 15px;
+}
+
+.admindash-form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #023069;
+}
+
+.admindash-form-group input,
+.admindash-form-group textarea,
+.admindash-form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.admindash-form-group input:focus,
+.admindash-form-group textarea:focus,
+.admindash-form-group select:focus,
+.admindash-form-group textarea:focus {
+ outline: none; 
+}
+
+.admindash-btn {
+  background: #023069;
+  color: white;
+  padding: 6px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.admindash-table-topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.admindash-search-input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 250px;
+  outline: none;
+}
+
+.admindash-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 15px;
+  align-items: center;
+}
+
+.admindash-pagination button {
+  padding: 6px 12px;
+  border: none;
+  background: #023069;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.admindash-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.admindash-filter-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.admindash-filter-bar input {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  width: 260px; 
+}
+
+.admindash-filter-bar button {
+  padding: 6px 20px;
+  background: #023069;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

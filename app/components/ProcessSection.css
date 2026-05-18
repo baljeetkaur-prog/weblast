@@ -1,0 +1,267 @@
+/* Section */
+.processsec-section {
+  background: #fff !important;
+  padding: 100px 0;
+}
+
+/* Header */
+.processsec-header {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 60px;
+}
+
+.processsec-subtitle {
+      color: #0088fe; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.processsec-header h2 {
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.3;
+  /* Remove nowrap so text can wrap on small screens */
+  white-space: normal;  
+  word-break: break-word; /* ensures long words wrap */
+}
+
+.processsec-header p {
+      color: #555;
+    margin-bottom: 5px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Grid */
+.processsec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.processsec-card {
+  position: relative; /* 🔥 required */
+  overflow: hidden;   /* 🔥 keep circle inside */
+
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 4px;
+  transition: 0.3s;
+  background: #0088fe; 
+  color: #fff;
+}
+.processsec-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hover */
+.processsec-card:hover {
+ cursor: pointer;
+}
+
+.processsec-icon {
+  width: 70px;
+  height: 70px;
+  background:#0f3f91;  /* 🔥 dark blue circle */
+  color: #fff;
+
+  border-radius: 50%; /* 🔥 make circle */
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 10px;
+  font-size: 24px;
+}
+
+/* Step label */
+.processsec-step {
+  display: block;
+  font-size: 20px;
+  color:#0f3f91;  /* accent contrast */
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Title */
+.processsec-card h3 {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 10px;
+  font-weight: 600; 
+}
+
+/* Description */
+.processsec-card p {
+  font-size: 16px;
+  color: #eafcff;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .processsec-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .processsec-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .processsec-header h2 {
+    font-size: 26px;
+  }
+}
+/* Responsive - Tablets */
+@media (max-width: 992px) {
+  .processsec-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .processsec-card {
+    padding: 25px 15px;
+  }
+
+  .processsec-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+  }
+
+  .processsec-card h3 {
+    font-size: 20px;
+  }
+
+  .processsec-card p {
+    font-size: 14px;
+  }
+}
+
+/* Responsive - Mobile */
+@media (max-width: 600px) {
+  .processsec-section {
+    padding: 60px 20px; /* Reduce top/bottom padding */
+  }
+
+  .processsec-header {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .processsec-header h2 {
+    font-size: 24px;
+    line-height: 1.4;
+    white-space: normal; /* allow wrapping */
+  }
+
+  .processsec-header p {
+    font-size: 14px;
+  }
+
+  .processsec-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .processsec-card {
+    padding: 20px 15px;
+  }
+
+  .processsec-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .processsec-step {
+    font-size: 18px;
+  }
+
+  .processsec-card h3 {
+    font-size: 18px;
+  }
+
+  .processsec-card p {
+    font-size: 13px;
+  }
+}
+
+/* Extra small mobiles */
+@media (max-width: 400px) {
+  .processsec-header h2 {
+    font-size: 20px;
+  }
+
+  .processsec-card {
+    padding: 15px 10px;
+  }
+
+  .processsec-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
+
+  .processsec-step {
+    font-size: 16px;
+  }
+
+  .processsec-card h3 {
+    font-size: 16px;
+  }
+
+  .processsec-card p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 992px) {
+  .processsec-header h2 {
+    font-size: 28px;
+    white-space: normal; /* allow wrapping */
+  }
+}
+
+@media (max-width: 600px) {
+  .processsec-header h2 {
+    font-size: 24px;
+    white-space: normal;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 400px) {
+  .processsec-header h2 {
+    font-size: 20px;
+  }
+}
+.processsec-header h2,
+.processsec-card h3 {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+}
+.processsec-header h2,
+.processsec-card h3 {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.5px;
+}
+.processsec-card {
+  position: relative;
+  z-index: 1;
+}
+
+.processsec-card::before {
+  z-index: 0;
+  pointer-events: none;
+}

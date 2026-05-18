@@ -1,0 +1,207 @@
+/* ================= SECTION ================= */
+.blog-section {
+  background: #fff;
+  padding: 100px 20px;
+}
+
+/* Container */
+.blog-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* Header */
+.blog-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.blog-small {
+  color: #0088fe;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.blog-big {
+     color: #000;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 40px;
+      font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Grid */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 0px 10px rgba(0,0,0,0.06);
+  transition: 0.3s;
+
+  display: flex;           /* 🔥 */
+  flex-direction: column;  /* 🔥 */
+}
+
+.blog-card:hover {
+cursor: pointer;
+}
+
+/* Image */
+.blog-image {
+  position: relative;
+   overflow: hidden; 
+}
+
+.blog-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+
+  transition: transform 0.7s ease-in-out; /* smooth zoom */
+}
+.blog-card:hover .blog-image img {
+  transform: scale(1.08); /* 🔥 zoom in */
+}
+/* Date Badge */
+.blog-date {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background:#0f3f91; 
+  color: #fff;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+.blog-content {
+  padding: 20px;
+
+  display: flex;           /* 🔥 */
+  flex-direction: column;  /* 🔥 */
+  flex: 1;                 /* 🔥 fills remaining space */
+}
+.blog-content h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 600; 
+  color: #000; 
+}
+
+.blog-content p {
+  font-size: 15px;
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.blog-read {
+  background: #0088fe;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+   margin-top: auto; 
+  transition: 0.3s;
+  width: 130px; 
+
+  display: inline-flex;   /* 🔥 align text + icon */
+  align-items: center;
+  gap: 6px;               /* space between text & arrow */
+}
+
+.blog-read:hover {
+  background: #0f3f91; 
+}
+
+/* Icon styling */
+.blog-read svg {
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+/* 🔥 subtle hover animation */
+.blog-read:hover svg {
+  transform: translateX(3px);
+}
+
+/* Optional text link */
+/*
+.blog-read-text {
+  color: #1fb9c9;
+  font-weight: 600;
+  cursor: pointer;
+}
+*/
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .blog-section {
+    padding: 70px 20px;
+  }
+
+  .blog-big {
+    font-size: 28px;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Button Wrapper */
+.blog-btn-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+/* Button */
+.blog-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background:#0f3f91; 
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.blog-btn:hover {
+  background: #0f3f91; 
+}
+
+/* Icon */
+.blog-btn-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.blog-btn:hover .blog-btn-icon {
+  transform: translateX(4px);
+}

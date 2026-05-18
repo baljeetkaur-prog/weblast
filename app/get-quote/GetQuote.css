@@ -1,0 +1,376 @@
+/* ===== Banner Section ===== */
+.getquote-banner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+
+  background-image: url("/images/bg_img2.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay */
+.getquote-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Container */
+.getquote-banner-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+/* Title */
+.getquote-title {
+  font-size: 55px;
+  font-family: 'Oswald', sans-serif;
+  margin-bottom: 5px;
+}
+
+/* Breadcrumb */
+.getquote-breadcrumb {
+  font-size: 15px;
+}
+
+.getquote-breadcrumb a {
+  color: #0088fe;
+  text-decoration: none;
+}
+
+.getquote-breadcrumb span {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .getquote-banner {
+    height: 220px;
+  }
+
+  .getquote-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .getquote-title {
+    font-size: 22px;
+  }
+}
+/* ===== Section ===== */
+.getquote-section {
+  padding: 100px 0;
+  background: #f8f8f8;
+}
+
+/* Container */
+.getquote-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+/* ===== LEFT CONTENT ===== */
+.getquote-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.getquote-subtitle {
+  font-size: 15px;
+  color: #0088fe;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.getquote-left h2 {
+  font-size: 40px;
+  font-family: 'Oswald', sans-serif;
+  margin-bottom: 15px;
+  line-height: 1.3;
+  color: #000; 
+}
+
+.getquote-left p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ===== FORM ===== */
+.getquote-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 4px;
+    box-sizing: border-box;
+}
+/* Rows */
+.getquote-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.getquote-form input,
+.getquote-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.getquote-form input:focus,
+.getquote-form textarea:focus {
+outline: none; 
+}
+
+/* Textarea */
+.getquote-form textarea {
+  margin-bottom: 15px;
+  resize: none;
+}
+.getquote-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.getquote-form select:focus {
+  outline: none; 
+}
+
+/* Button */
+.getquote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  background: #0f3f91;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 15px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.getquote-btn:hover {
+  background: #0088fe;
+}
+
+/* Icon animation */
+.getquote-icon {
+  transition: transform 0.3s ease;
+}
+/* ===== RESPONSIVE ===== */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .getquote-container {
+    grid-template-columns: 1fr;
+  }
+
+  .getquote-left h2 {
+    font-size: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .getquote-section {
+    padding: 70px 0;
+  }
+
+  .getquote-left {
+    text-align: center;
+    align-items: center;
+  }
+
+  .getquote-left h2 {
+    font-size: 24px;
+  }
+
+  .getquote-left p {
+    font-size: 14px;
+  }
+
+  .getquote-row {
+    flex-direction: column;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+  .getquote-left h2 {
+    font-size: 20px;
+  }
+
+  .getquote-btn {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+}
+/* Form group */
+.getquote-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Labels */
+.getquote-group label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Required star */
+.required {
+  color: red;
+  margin-left: 3px;
+}
+.getquote-captcha {
+  margin: 10px 0;
+}
+/* Placeholder color */
+.getquote-form input::placeholder,
+.getquote-form textarea::placeholder {
+  color: #999;
+  opacity: 1; /* important for Firefox */
+}
+
+/* For better browser support */
+.getquote-form input::-webkit-input-placeholder,
+.getquote-form textarea::-webkit-input-placeholder {
+  color: #999;
+}
+
+.getquote-form input:-ms-input-placeholder,
+.getquote-form textarea:-ms-input-placeholder {
+  color: #999;
+}
+
+.getquote-form input::-ms-input-placeholder,
+.getquote-form textarea::-ms-input-placeholder {
+  color: #999;
+}
+@media (max-width: 768px) {
+  .getquote-container {
+    padding: 0 15px; /* ensures equal left-right spacing */
+  }
+
+  .getquote-form {
+    width: 100%;
+    margin: 0 auto; /* center horizontally */
+  }
+}
+@media (max-width: 768px) {
+  .getquote-container {
+    padding: 0 12px; /* reduce outer padding */
+  }
+
+  .getquote-form {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px; /* reduce inner padding */
+  }
+
+  .getquote-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.getquote-form select:required:invalid {
+  color: #999;
+}
+
+.getquote-form select option {
+  color: #000;
+}
+
+/* placeholder option hidden look */
+.getquote-form select option[value=""] {
+  color: #999;
+}
+.getquote-form select {
+  appearance: none;
+  background: #fff url("data:image/svg+xml;utf8,<svg fill='black' height='20' viewBox='0 0 20 20' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M5 7l5 5 5-5z'/></svg>") no-repeat right 12px center;
+  padding-right: 40px;
+}
+/* placeholder color */
+.getquote-group input::placeholder,
+.getquote-group textarea::placeholder {
+  color: #888; /* darker than default */
+  opacity: 1;  /* important for consistency */
+}
+.getquote-form select:required:invalid {
+  color: #999;
+}
+
+.getquote-form select option {
+  color: #000;
+}
+
+/* placeholder option */
+.getquote-form select option[value=""] {
+  color: #999;
+}
+.getquote-form select {
+  color: #999; /* default placeholder look */
+}
+
+.getquote-form select:valid {
+  color: #000; /* after selection */
+}
+.getquote-form input[type="file"] {
+margin-bottom: 15px; 
+}
+.file-preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+  margin-bottom: 15px;
+}
+
+.file-preview-item {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.file-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

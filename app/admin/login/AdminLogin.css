@@ -1,0 +1,123 @@
+/* Page background */
+.admin-login {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f5f7fa;
+}
+
+/* Card */
+.login-card {
+  background: #fff;
+  width: 360px;
+  padding: 40px 35px;
+
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+
+  text-align: center;
+}
+
+/* Logo */
+.login-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Heading */
+.login-card h2 {
+  font-size: 22px;
+  color: #202124;
+  margin-bottom: 0; 
+  font-weight: 500;
+}
+
+.login-card p {
+  font-size: 14px;
+  color: #5f6368;
+  margin-bottom: 30px;
+}
+
+/* Input group */
+.input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  color: #5f6368;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.input-group input {
+  width: 100%;
+  padding: 11px 12px;
+
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.input-group input:focus {
+  border-color:#0088fe;
+  box-shadow: 0 0 0 1px #0088fe;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px;
+
+  background: #0f3f91;
+  color: #fff;
+
+  border: none;
+  border-radius: 4px;
+
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.login-card button:hover {
+  background: #0088fe;
+}
+/* Password wrapper */
+.password-wrapper {
+  position: relative;
+}
+
+/* Input with space for icon */
+.password-wrapper input {
+  width: 100%;
+  padding: 11px 40px 11px 12px; /* right padding for icon */
+}
+
+/* Eye icon */
+.eye-icon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+
+  cursor: pointer;
+  color: #5f6368;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.eye-icon:hover {
+  color: #0f3f91;
+}

@@ -1,0 +1,304 @@
+/* ==================== SECTION ==================== */
+.whychoose-section {
+  background: #f8f8f8;
+  padding: 100px 0;
+}
+
+/* ==================== CONTAINER ==================== */
+.whychoose-container {
+  display: flex;
+  align-items: flex-start;   /* better for mobile stacking */
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: 0 auto;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* ==================== LEFT TEXT ==================== */
+.whychoose-left {
+  flex: 1 1 500px;
+}
+
+.whychoose-small {
+  color: #0088fe; 
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.whychoose-big {
+  color: #000;
+   font-family: 'Oswald', sans-serif;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.whychoose-left p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.whychoose-small,
+.whychoose-left p {
+  font-family: 'Inter', sans-serif;
+}
+
+.whychoose-cta {
+  color: #fff;
+  cursor: pointer;
+  background: #0f3f91; 
+  border: none;
+  border-radius: 4px;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  font-size: 16px;
+  transition: all 0.3s;
+  display: flex;
+    display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.whychoose-cta:hover {
+  background: #0a4a9c;
+}
+
+.whychoose-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.whychoose-cta:hover .whychoose-icon {
+  transform: translateX(4px);
+}
+
+.whychoose-right {
+  flex: 1 1 500px;
+  max-width: 500px;
+  width: 100%;
+  position: relative; /* make badges absolute inside this container */
+}
+.compare-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+
+.compare-container .react-compare-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.badge.before {
+  left: 15px;
+  top: 15px;      /* move to top */
+  transform: none; /* remove vertical center */
+}
+
+.badge.after {
+  right: 15px;
+  top: 15px;
+  transform: none;
+}
+
+.compare-container .react-compare-slider-handle {
+  touch-action: none;     /* ensures slider handle works on mobile */
+}
+
+/* ==================== BADGES ==================== */
+.badge {
+  position: absolute;
+  top: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.badge.before { left: 15px; }
+.badge.after  { right: 15px; }
+.badge.before {
+  left: 15px;
+  top: 50%;             /* vertical center */
+  transform: translateY(-50%);
+}
+
+.badge.after {
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+/* ==================== TABLET ==================== */
+@media (max-width: 992px) {
+  .whychoose-container {
+    flex-direction: column-reverse; /* image first like AboutSection */
+    gap: 40px;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .whychoose-left,
+  .whychoose-right {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .whychoose-right {
+    display: flex;
+    justify-content: center;
+  }
+
+  .compare-container {
+    height: 320px;
+    max-width: 100%;
+  }
+
+  .whychoose-left {
+    align-items: center;
+  }
+
+  .whychoose-cta {
+    justify-content: center;
+  }
+}
+/* ==================== MOBILE ==================== */
+@media (max-width: 768px) {
+  .whychoose-container {
+    gap: 15px;
+  }
+
+  /* 🔥 Match AboutSection typography */
+  .whychoose-big {
+    font-size: 26px;
+  }
+   .whychoose-left {
+    margin-bottom: 0; /* remove extra spacing */
+  }
+  .whychoose-right {
+    margin-top: 0;
+  }
+
+  .whychoose-left p {
+    font-size: 14px;
+  }
+
+  /* Center content like AboutSection */
+  .whychoose-left {
+    text-align: center;
+    align-items: center;
+  }
+
+  .whychoose-cta {
+    margin: 0 auto;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .compare-container {
+    height: 450px;
+  }
+
+  .badge {
+    font-size: 13px;
+    padding: 5px 12px;
+    top: 12px;
+  }
+}
+/* ==================== SMALL MOBILE ==================== */
+@media (max-width: 480px) {
+  .whychoose-big {
+    font-size: 22px;
+  }
+
+  .whychoose-left p {
+    font-size: 13px;
+  }
+
+  .whychoose-cta {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  .compare-container {
+    height: 450px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 4px 10px;
+    top: 10px;
+  }
+}
+.second-row {
+  margin-top: 80px;
+}
+
+/* Flip layout */
+.second-row .whychoose-right {
+  order: 1;
+}
+
+.second-row .whychoose-left {
+  order: 2;
+}
+
+@media (max-width: 992px) {
+  .whychoose-container {
+    flex-direction: column-reverse; /* default (first section) */
+  }
+
+  /* ✅ Override ONLY second row */
+  .second-row {
+    flex-direction: column; /* image first, then text */
+  }
+}
+.second-row {
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .second-row {
+    margin-top: 10px;
+  }
+
+  .second-row .whychoose-right {
+    margin-bottom: 0px;
+  }
+
+  .second-row .whychoose-left {
+    margin-top: 0;
+  }
+}
+.second-row .whychoose-right {
+  order: 1;
+}
+
+.second-row .whychoose-left {
+  order: 2;
+}
+
+@media (max-width: 768px) {
+  .second-row .whychoose-right,
+  .second-row .whychoose-left {
+    order: unset;
+  }
+  .whychoose-section{
+    padding: 50px 0; 
+  }
+}
+  

@@ -1,0 +1,276 @@
+/* ===== Global ===== */
+.contactpage {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== Banner ===== */
+.contactpage-banner {
+  position: relative;
+  height: 300px;
+  background: url("/images/bg_img2.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contactpage-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.contactpage-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.contactpage-title {
+  font-size: 55px;
+  font-weight: 700;
+  font-family: 'Oswald', sans-serif;
+}
+
+.contactpage-breadcrumb a {
+  color: #0088fe;
+  text-decoration: none;
+}
+
+.contactpage-breadcrumb span {
+  color: #fff;
+}
+
+/* ===== Section ===== */
+.contactpage-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.contactpage-inner {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+/* ===== LEFT ===== */
+.contactpage-left h2,
+.contactpage-right h2 {
+  font-size: 40px;
+  font-family: 'Oswald', sans-serif;
+  margin-bottom: 10px;
+  color: #000; 
+}
+
+.contactpage-left p {
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 16px; 
+}
+
+/* ===== FORM ===== */
+.contactpage-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contactpage-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.contactpage-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contactpage-form .full-width {
+  grid-column: 1 / -1;
+}
+
+.contactpage-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.contactpage-form input,
+.contactpage-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+}
+
+.contactpage-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contactpage-form input:focus,
+.contactpage-form textarea:focus {
+  outline: none; 
+}
+
+.contactpage-form .required {
+  color: red;
+  margin-left: 2px;
+}
+
+/* Button */
+.contactpage-form button {
+  background: #0f3f91;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  width: fit-content;
+  align-self: flex-start;
+  border-radius: 4px;
+    display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contactpage-form button:hover {
+  background: #0088fe;
+}
+
+/* ===== RIGHT ===== */
+.contactpage-map iframe {
+  border: 0;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.contactpage-info {
+  margin-top: 20px;
+}
+
+.contactpage-info h3 {
+  margin-bottom: 10px;
+}
+
+.contactpage-info p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* ===== SOCIAL ICONS (FIXED + CLEAN) ===== */
+.contactpage-social {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.contactpage-social svg {
+  background: #0088fe;
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  padding: 9px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contactpage-social svg:hover {
+  background: #0f3f91;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .contactpage-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contactpage-title {
+    font-size: 28px;
+  }
+
+  .contactpage-section {
+    padding: 70px 0;
+  }
+
+  .contactpage-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contactpage-left h2,
+  .contactpage-right h2 {
+    font-size: 24px;
+  }
+}
+.contactpage-info p svg {
+  color: #0088fe;
+  font-size: 20px;
+}
+.contactpage-form input::placeholder,
+.contactpage-form textarea::placeholder {
+  color: #999;
+  opacity: 1; /* important for Firefox */
+}
+
+/* Webkit browsers */
+.contactpage-form input::-webkit-input-placeholder,
+.contactpage-form textarea::-webkit-input-placeholder {
+  color: #999;
+}
+
+/* Edge / IE */
+.contactpage-form input:-ms-input-placeholder,
+.contactpage-form textarea:-ms-input-placeholder {
+  color: #999;
+}
+
+.contactpage-form input::-ms-input-placeholder,
+.contactpage-form textarea::-ms-input-placeholder {
+  color: #999;
+}
+/* ===== FILE PREVIEW (CONTACT ONLY) ===== */
+.contact-file-preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 4px;   /* 🔥 smaller gap */
+}
+
+.contact-file-preview-item {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+}
+
+.contact-file-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-file-preview-item p {
+  font-size: 10px;
+  padding: 4px;
+  text-align: center;
+}

@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500&display=swap');
+body {
+  font-family: 'Inter', sans-serif;
+}
+.carousel {
+  position: relative;
+  height: 90vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Video */
+.carousel-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay */
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Content */
+.carousel-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+/* Text */
+.carousel-subtitle {
+  font-size: 18px;
+    font-family: 'Inter', sans-serif;
+  color: #0088fe; 
+  margin-bottom: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1.5; 
+}
+
+.carousel-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  max-width: 900px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.carousel-desc {
+  font-size: 20px;
+  max-width: 900px;
+    font-family: 'Inter', sans-serif;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+/* Buttons */
+.carousel-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* Secondary Button */
+.secondary-btn {
+  background: #0088fe; 
+  border: 2px solid transparent;
+   font-family: 'Inter', sans-serif;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+  font-size: 16px; 
+}
+
+.secondary-btn:hover {
+  background: transparent; 
+  color: #0088fe; 
+  border: 2px solid #0088fe; 
+}
+
+/* 🔥 Responsive */
+@media (max-width: 768px) {
+  .carousel {
+    height: 80vh;
+  }
+
+  .carousel-title {
+    font-size: 32px;
+  }
+
+  .carousel-desc {
+    font-size: 16px;
+  }
+
+  .carousel-buttons {
+    flex-direction: column;
+  }
+}
+/* Dots */
+.carousel-dots {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  z-index: 2;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: #0088fe; 
+  transform: scale(1.2);
+}
+/* Slide Animations */
+.slide-right {
+  animation: slideFromRight 0.8s ease forwards;
+}
+
+.slide-left {
+  animation: slideFromLeft 0.8s ease forwards;
+}
+
+@keyframes slideFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.carousel-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* TRACK (this is the slider) */
+.carousel-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.8s ease-in-out;
+}
+
+/* each slide = full screen width */
+.carousel-slide {
+  min-width: 100%;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* buttons stay fixed */
+.carousel-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.carousel-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* wrapper for services button */
+.services-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* badge OVERLAPPING the button */
+.trusted-badge-nav {
+  position: absolute;
+  top: -60px;
+  right: -120px;
+  width: 200px;
+  height: auto;
+  z-index: 5;
+  pointer-events: none;
+}
+@media (max-width: 768px) {
+  .trusted-badge-nav {
+    width: 100px;
+    top: -30px;
+    right: -80px;
+  }
+}
+@media (max-width: 768px) {
+
+  /* reduce gap between description and buttons */
+  .carousel-desc {
+    margin-bottom: 15px; /* was 30px */
+  }
+
+  /* tighten button section */
+  .carousel-buttons {
+    margin-top: 10px; /* was 20px */
+  }
+
+  /* slightly reduce title spacing */
+  .carousel-title {
+    margin-bottom: 10px; /* was 16px */
+  }
+}
