@@ -3,7 +3,7 @@ import { FaHouseFloodWater } from "react-icons/fa6";
 export const translations = {
   en: {
     nav: {
-      home: "Homes",
+      home: "Home",
       about: "About Us",
       services: "Services",
       blogs: "Blogs",
